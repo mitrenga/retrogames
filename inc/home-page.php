@@ -61,12 +61,13 @@ $tsToken = $tsNow . '.' . hash_hmac('sha256', (string)$tsNow, $tsKey);
       { "@type": "ListItem", "position": 4, "name": "Bobby Bearing", "url": "<?= $webURL ?>bobby-bearing" },
       { "@type": "ListItem", "position": 5, "name": "R-Type", "url": "<?= $webURL ?>r-type" },
       { "@type": "ListItem", "position": 6, "name": "Jetpac", "url": "<?= $webURL ?>jetpac" },
-      { "@type": "ListItem", "position": 7, "name": "Boulder Dash", "url": "<?= $webURL ?>boulder-dash" },
-      { "@type": "ListItem", "position": 8, "name": "Boulder Dash II", "url": "<?= $webURL ?>boulder-dash-2" },
-      { "@type": "ListItem", "position": 9, "name": "Space Invaders", "url": "<?= $webURL ?>space-invaders" },
-      { "@type": "ListItem", "position": 10, "name": "Pac-Man", "url": "<?= $webURL ?>pac-man" },
-      { "@type": "ListItem", "position": 11, "name": "Asteroids", "url": "<?= $webURL ?>asteroids" },
-      { "@type": "ListItem", "position": 12, "name": "Donkey Kong", "url": "<?= $webURL ?>donkey-kong" }
+      { "@type": "ListItem", "position": 7, "name": "F.I.R.E.", "url": "<?= $webURL ?>f.i.r.e" },
+      { "@type": "ListItem", "position": 8, "name": "Boulder Dash", "url": "<?= $webURL ?>boulder-dash" },
+      { "@type": "ListItem", "position": 9, "name": "Boulder Dash II", "url": "<?= $webURL ?>boulder-dash-2" },
+      { "@type": "ListItem", "position": 10, "name": "Space Invaders", "url": "<?= $webURL ?>space-invaders" },
+      { "@type": "ListItem", "position": 11, "name": "Pac-Man", "url": "<?= $webURL ?>pac-man" },
+      { "@type": "ListItem", "position": 12, "name": "Asteroids", "url": "<?= $webURL ?>asteroids" },
+      { "@type": "ListItem", "position": 13, "name": "Donkey Kong", "url": "<?= $webURL ?>donkey-kong" }
     ]
   }
   </script>
@@ -260,6 +261,30 @@ $tsToken = $tsNow . '.' . hash_hmac('sha256', (string)$tsNow, $tsKey);
               <div class="game-card__actions">
                 <a class="btn btn--primary" href="https://jetpac.remake.free" rel="external">Play now</a>
                 <a class="btn btn--grey" href="https://jetpac.remake.free/about" rel="external">About</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-reveal>
+            <a class="game-card__media" href="f.i.r.e" aria-hidden="true" tabindex="-1">
+              <img src="images/fire-cover.png" alt="F.I.R.E. screenshot: the ship firing across a field of stars at the first wave of spinning enemies, one of them already turned into a bonus sphere marked B, above the cyan panel with the score, the SPEED, MULTI, LASER and SHIELD equipment and the message YOU HAVE 3 LIVES" width="800" height="500" loading="lazy">
+            </a>
+            <div class="game-card__body">
+              <p class="eyebrow">1988<br>Fuxoft</p>
+              <h3><a href="f.i.r.e">F.I.R.E.</a></h3>
+              <p class="game-card__desc">
+                Fly through a field of stars against waves of enemies and four bosses, turning
+                the bonuses they drop into speed, multiple shots, a laser or a shield.
+                František Fuka's shoot 'em up, with the AY sound of the 128K version.
+              </p>
+              <dl class="specs">
+                <div><dt>Year</dt><dd>1988</dd></div>
+                <div><dt>Genre</dt><dd>Shooter</dd></div>
+                <div><dt>Original</dt><dd>ZX Spectrum</dd></div>
+              </dl>
+              <div class="game-card__actions">
+                <a class="btn btn--primary" href="https://f.i.r.e.remake.free" rel="external">Play now</a>
+                <a class="btn btn--grey" href="https://f.i.r.e.remake.free/about" rel="external">About</a>
               </div>
             </div>
           </article>

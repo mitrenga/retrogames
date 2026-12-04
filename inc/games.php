@@ -158,6 +158,31 @@ return [
     ],
   ],
 
+  'f.i.r.e' => [
+    'name'         => 'F.I.R.E.',
+    'title'        => 'F.I.R.E. — Play the ZX Spectrum Shoot \'Em Up Free in Your Browser',
+    'description'  => 'Play F.I.R.E. online for free: our faithful browser remake of František Fuka\'s 1988 ZX Spectrum shoot \'em up. Four levels, four bosses, speed, multiple shots, a laser and a shield, with the AY sound of the 128K version, no installation.',
+    'year'         => '1988',
+    'publisher'    => 'Fuxoft',
+    'maker'        => 'Fuxoft',
+    'author'       => 'František Fuka',
+    'genre'        => 'Shooter',
+    'platform'     => ['ZX Spectrum', 'Web browser'],
+    'original'     => 'ZX Spectrum',
+    'playUrl'      => 'https://f.i.r.e.remake.free',
+    'aboutUrl'     => 'https://f.i.r.e.remake.free/about',
+    'own'          => true,
+    'cover'        => 'fire-cover.png',
+    'coverAlt'     => 'F.I.R.E. screenshot: the ship firing across a field of stars at the first wave of spinning enemies, one of them already turned into a bonus sphere marked B, above the cyan panel with the score, the SPEED, MULTI, LASER and SHIELD equipment and the message YOU HAVE 3 LIVES',
+    'lead'         => 'Fly through a field of stars against waves of enemies and four bosses, and turn the bonuses they leave behind into speed, multiple shots, a laser or a shield — František Fuka\'s 1988 ZX Spectrum shoot \'em up, faithfully remade for your browser.',
+    'body'         => [
+      '<em>F.I.R.E.</em> — Fast, Ingenious and Risky Elimination — was written in 1988 for the ZX Spectrum by František Fuka, known as Fuxoft, who did its program, graphics, sound and music himself; by his own account in the game\'s scrolling message, in about three weeks. It is a horizontal shoot \'em up: a lone ship against waves of enemies that fly their set paths across the screen, through four levels that each end with a boss.',
+      'The heart of the game is the SELECT key. Enemies leave bonuses behind, and each one you collect moves a cursor along the panel: SPEED, MULTI, LASER, SHIELD. Press SELECT and the bonuses you have saved up turn into whatever the cursor points at — so every pickup is a small decision between a modest upgrade now and a better one later. Lose the ship and you go back to the last checkpoint.',
+      'There is no landscape to hide behind. The original scrolls nothing as a picture: on every pass it wipes the play area and draws it again from 64 stars and a list of sprites, which is how it keeps dozens of objects moving smoothly on a 3.5 MHz machine. The game runs on the 48K Spectrum with the beeper and on the Spectrum 128 with music and effects for the AY sound chip.',
+      'The version you can play here is our own remake of the 128K version, built on the same custom svision engine as our other browser remakes of ZX Spectrum games. Its graphics, enemies and AY sound come from the original program, and it runs in any modern browser — no emulator, no installation. See the game\'s About page for the full story of the remake.',
+    ],
+  ],
+
   'boulder-dash' => [
     'name'         => 'Boulder Dash',
     'title'        => 'Boulder Dash — Play the 8-bit Digging Classic Free in Your Browser',
