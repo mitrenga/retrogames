@@ -64,10 +64,11 @@ $tsToken = $tsNow . '.' . hash_hmac('sha256', (string)$tsNow, $tsKey);
       { "@type": "ListItem", "position": 7, "name": "F.I.R.E.", "url": "<?= $webURL ?>f.i.r.e" },
       { "@type": "ListItem", "position": 8, "name": "Boulder Dash", "url": "<?= $webURL ?>boulder-dash" },
       { "@type": "ListItem", "position": 9, "name": "Boulder Dash II", "url": "<?= $webURL ?>boulder-dash-2" },
-      { "@type": "ListItem", "position": 10, "name": "Space Invaders", "url": "<?= $webURL ?>space-invaders" },
-      { "@type": "ListItem", "position": 11, "name": "Pac-Man", "url": "<?= $webURL ?>pac-man" },
-      { "@type": "ListItem", "position": 12, "name": "Asteroids", "url": "<?= $webURL ?>asteroids" },
-      { "@type": "ListItem", "position": 13, "name": "Donkey Kong", "url": "<?= $webURL ?>donkey-kong" }
+      { "@type": "ListItem", "position": 10, "name": "Contra", "url": "<?= $webURL ?>contra" },
+      { "@type": "ListItem", "position": 11, "name": "Space Invaders", "url": "<?= $webURL ?>space-invaders" },
+      { "@type": "ListItem", "position": 12, "name": "Pac-Man", "url": "<?= $webURL ?>pac-man" },
+      { "@type": "ListItem", "position": 13, "name": "Asteroids", "url": "<?= $webURL ?>asteroids" },
+      { "@type": "ListItem", "position": 14, "name": "Donkey Kong", "url": "<?= $webURL ?>donkey-kong" }
     ]
   }
   </script>
@@ -331,6 +332,29 @@ $tsToken = $tsNow . '.' . hash_hmac('sha256', (string)$tsNow, $tsKey);
               </dl>
               <div class="game-card__actions">
                 <a class="btn btn--primary" href="https://boulder-dash.com/bd2/" rel="external">Play now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-reveal>
+            <a class="game-card__media" href="contra" aria-hidden="true" tabindex="-1">
+              <img src="images/contra-cover.png" alt="Contra screenshot: a commando with a rifle running along the grassy jungle cliff of the first stage, palm trees and snowy mountains behind him, water below" width="800" height="500" loading="lazy">
+            </a>
+            <div class="game-card__body">
+              <p class="eyebrow">1988<br>Konami</p>
+              <h3><a href="contra">Contra</a></h3>
+              <p class="game-card__desc">
+                Konami's run-and-gun classic in its famous NES version: eight stages of jungle,
+                bases and alien lair, eight-way aiming and the legendary spread gun. Runs in an
+                emulator on an unofficial fan page — on phones too.
+              </p>
+              <dl class="specs">
+                <div><dt>Year</dt><dd>1988</dd></div>
+                <div><dt>Genre</dt><dd>Run and gun</dd></div>
+                <div><dt>Original</dt><dd>NES</dd></div>
+              </dl>
+              <div class="game-card__actions">
+                <a class="btn btn--primary" href="https://contragame.dev/" rel="external">Play now</a>
               </div>
             </div>
           </article>
